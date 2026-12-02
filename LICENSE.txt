@@ -1,0 +1,83 @@
+ЛІЦЕНЗІЙНА УГОДА КІНЦЕВОГО КОРИСТУВАЧА
+SparSITAltium — плагін для Altium Designer
+Версія 1.4.11
+
+Правовласник: SparSIT, https://www.sparsit.com.ua
+Встановлюючи або використовуючи програму SparSITAltium (далі — «Програма»),
+ви погоджуєтеся з умовами цієї угоди. Якщо ви не згодні — не встановлюйте
+Програму.
+
+1. ЛІЦЕНЗІЯ
+1.1. Правовласник надає вам безоплатну, невиключну, безстрокову ліцензію на
+     встановлення та використання цієї версії Програми на будь-якій кількості
+     комп'ютерів для власних і комерційних проєктів (розробка та виробництво
+     друкованих плат).
+1.2. Ця версія Програми надається безкоштовно. Умови для майбутніх версій
+     можуть відрізнятися; вони не змінюють умов для вже отриманої версії.
+
+2. ОБМЕЖЕННЯ
+Без письмового дозволу правовласника заборонено:
+2.1. продавати, здавати в оренду або іншим чином поширювати Програму за
+     плату, зокрема в складі інших продуктів;
+2.2. викладати Програму для завантаження на інших ресурсах — давайте
+     посилання на https://www.sparsit.com.ua/tools/altium-sparsit/;
+2.3. змінювати, декомпілювати чи дизасемблювати Програму, крім випадків,
+     прямо дозволених законом;
+2.4. видаляти або змінювати відомості про авторські права.
+
+3. ALTIUM DESIGNER
+3.1. Програма є незалежним розширенням і не пов'язана з Altium LLC, не
+     схвалена і не підтримується нею. Altium та Altium Designer — торговельні
+     марки Altium LLC.
+3.2. Для роботи потрібна ліцензійна копія Altium Designer. Бібліотеки
+     Altium (Altium.SDK.dll, Altium.SDK.Interfaces.dll) не входять до складу
+     Програми: інсталятор використовує файли з вашої встановленої копії
+     Altium Designer.
+
+4. ВІДМОВА ВІД ГАРАНТІЙ
+4.1. Програма надається «ЯК Є», без будь-яких гарантій, явних чи
+     передбачуваних, зокрема гарантій придатності для певної мети.
+4.2. Перед відправленням файлів на виробництво перевіряйте результат
+     (Gerber, свердловку, BOM, координати) самостійно.
+
+5. ОБМЕЖЕННЯ ВІДПОВІДАЛЬНОСТІ
+Правовласник не несе відповідальності за будь-які прямі чи непрямі збитки,
+втрату даних, брак плат або упущену вигоду, пов'язані з використанням
+Програми, навіть якщо його було повідомлено про можливість таких збитків.
+
+6. ПРИПИНЕННЯ
+Ліцензія припиняється автоматично в разі порушення цієї угоди. Після
+припинення ви маєте видалити Програму.
+
+7. ЗАСТОСОВНЕ ПРАВО
+Угода регулюється законодавством України.
+
+Тиха інсталяція з параметром /S означає прийняття цієї угоди.
+
+-------------------------------------------------------------------------------
+КОМПОНЕНТИ ТРЕТІХ СТОРІН
+
+Інтерактивний HTML BOM у Програмі побудовано на основі проєкту
+InteractiveHtmlBom: https://github.com/openscopeproject/InteractiveHtmlBom
+
+MIT License
+
+Copyright (c) 2018 qu1ck
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
