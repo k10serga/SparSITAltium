@@ -1,0 +1,14 @@
+name: Побажання
+description: Нова можливість або зміна
+labels: [enhancement]
+body:
+  - type: textarea
+    id: task
+    attributes:
+      label: Яку задачу це вирішить
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: Як це має працювати
